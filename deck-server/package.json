@@ -1,0 +1,13 @@
+{
+  "name": "personal-deck",
+  "version": "1.0.0",
+  "description": "Turn a tablet or phone into a Stream Deck-style button panel for your Linux PC",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

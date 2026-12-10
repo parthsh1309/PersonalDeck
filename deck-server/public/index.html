@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Stream Deck</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header>
+    <span data-icon="apps"></span>
+    <div><h1 id="appTitle">My Stream Deck</h1><small id="appSub">Command Centre</small></div>
+    <div class="clock"><small id="date"></small><b id="time"></b></div>
+    <span id="dot" title="Server status"></span>
+    <button id="full" style="padding:10px" aria-label="Full screen"><span data-icon="frame"></span></button>
+  </header>
+
+  <nav id="tabs"></nav>
+
+  <div class="hero">
+    <svg class="mountain" viewBox="0 0 1000 150" preserveAspectRatio="none">
+      <path fill="#1d2636" d="M180 150L330 70L400 100L520 20L600 80L660 55L820 150Z"/>
+      <path fill="#cfd6e4" opacity=".55" d="M490 40L520 20L550 43L530 38L518 48L508 37Z"/>
+      <path fill="#121822" d="M100 150L280 105L390 130L560 75L700 130L780 105L920 150Z"/>
+    </svg>
+    <div><span class="muted" id="greet"></span><h2 class="normal" id="heroName"></h2><span class="muted normal" id="heroTag"></span></div>
+    <div id="media">
+      <div id="mediaTitle"></div>
+      <div class="controls">
+        <button data-media="prev" aria-label="Previous">⏮</button>
+        <button data-media="back">−10s</button>
+        <button data-media="toggle" id="playBtn" aria-label="Play or pause">⏸</button>
+        <button data-media="forward">+10s</button>
+        <button data-media="next" aria-label="Next">⏭</button>
+      </div>
+    </div>
+    <div class="normal">
+      <div class="muted label" style="margin-bottom:8px">Quick Actions</div>
+      <div class="quick">
+        <button id="quickBtn" aria-label="Quick action"><span data-icon="rocket"></span></button>
+        <button id="showAll" aria-label="Show all"><span data-icon="apps"></span></button>
+        <button id="findBtn" aria-label="Search"><span data-icon="search"></span></button>
+      </div>
+    </div>
+  </div>
+
+  <input id="search" placeholder="Search buttons...">
+  <main id="sections" style="display:flex;flex-direction:column;gap:14px"></main>
+
+</div>
+<div id="toast"></div>
+<dialog id="wins">
+  <h3 id="winTitle"></h3>
+  <div id="winList"></div>
+  <button id="closeAllWins" class="danger" style="text-align:center">Close all</button>
+  <button id="cancelWins" style="text-align:center">Cancel</button>
+</dialog>
+<dialog id="pick">
+  <h3>Choose what to close</h3>
+  <div id="checkList"></div>
+  <button id="closePicked" class="danger" style="text-align:center">Close selected</button>
+  <button id="cancelPick" style="text-align:center">Cancel</button>
+</dialog>
+<dialog id="ports">
+  <h3 id="menuTitle"></h3>
+  <div id="portList"></div>
+  <button id="closePorts" style="text-align:center">Cancel</button>
+</dialog>
+
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Your private setup: never commit these
+deck/
+deck-server/config.json
+deck-server/deck.log
+deck-server/my-icons/*
+!deck-server/my-icons/README.txt
+/deck-server/start.sh
+
+# Dependencies
+/deck-server/node_modules/
